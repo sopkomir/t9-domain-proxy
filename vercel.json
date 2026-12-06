@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://t9-trening-v2.sopkomir.workers.dev/$1"
+    }
+  ]
+}
